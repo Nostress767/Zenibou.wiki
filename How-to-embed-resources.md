@@ -1,8 +1,8 @@
-### Embedding media
+## Embedding media
 Include it in the source file with the IncludeMedia(resource,ext) macro  
 Change makefile to include resource.o during linking (add resource.o files separated by spaces after "resources=") 
 
-### Example using media
+## Example using media
 Supose you include test_image.png (with IncludeMedia(test_image,png) as test_image.o) as a sprite.  
 You can load it like this:
 
@@ -16,16 +16,15 @@ FreeSprite(&test);
 // Sprite is freed and cannot be used anymore (load it again if you want to use it)
 ```
 
-Creating embeddable media object example on Windows (10+)
---------------
+## Creating embeddable media object example 
+### On Windows 10+
 Open (double click) open_venv.bat
 
 On the Dev Environment, simply run:
 
     objcopy -I binary -O pe-i386 -B i386 resource.ext resource.o
 
-Creating embeddable media object example on GNU/Linux
---------------
+### On GNU/Linux
 Assuming you have objcopy installed:
 
     objcopy -I binary -O elf32-i386 -B i386 resource.ext resource.o
