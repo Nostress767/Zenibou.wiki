@@ -1,8 +1,8 @@
-### Embedding media:
+### Embedding media
 Include it in the source file with the IncludeMedia(resource,ext) macro  
 Change makefile to include resource.o during linking (add resource.o files separated by spaces after "resources=") 
 
-### Example using media: 
+### Example using media
 Supose you include test_image.png (with IncludeMedia(test_image,png) as test_image.o) as a sprite.  
 You can load it like this:
 
