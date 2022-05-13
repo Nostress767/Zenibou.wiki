@@ -7,9 +7,9 @@ Also, this project has no regard for safety, use at your own risk. No functions 
 Just **include** it like any other C style header.  
   
 The basic functionality can be found in the rest of the wiki:
-- [How to start the engine](https://github.com/Nostress767/Zenibou/wiki/How-to-start-the-engine)
+- [How to Start the Engine](https://github.com/Nostress767/Zenibou/wiki/How-to-start-the-engine)
 - [How to Draw](https://github.com/Nostress767/Zenibou/wiki/How-to-draw)
-- [How to embed resources](https://github.com/Nostress767/Zenibou/wiki/How-to-embed-resources)
+- [How to Embed Resources](https://github.com/Nostress767/Zenibou/wiki/How-to-embed-resources)
 ## Purpose of this project
 This was made as a mean of drawing pixels on the screen without any dependencies on frameworks or other languages.  
 I chose C, because it is a very small and simple language, but other ports will be made in the future.  
