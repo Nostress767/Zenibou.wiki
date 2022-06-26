@@ -6,7 +6,6 @@ X and Y are the coordinates for the window screen. Starting from the bottom-left
   
 The color is a 32 bit unsigned integer in the RGBA format. There is no transparency, so the alpha channel is merely for word alignment.  
   
-The engine uses a framebuffer which stretches from [ 0, 0, Window.starting_width, Window.starting_height ] to [ 0, 0, Window.width, Window.starting_height ] keeping the Window.starting_width/Window.starting_height aspect ratio when resizing.  
 The D function then updates this framebuffer with the color supplied, which is then drawn at EndFrame().  
 Since the window is single buffered, this means that any pixel data drawn to the screen is kept from one frame to the other, requiring drawing over it to change the pixels.  
 
@@ -15,4 +14,3 @@ Since the window is single buffered, this means that any pixel data drawn to the
 void C(u32 color);
 ```
 This function clears the screen with the given color.  
-The implementation of it just calls D on every pixel with the color.
