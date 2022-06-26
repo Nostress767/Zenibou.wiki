@@ -21,4 +21,5 @@ The very start of the project was inspired by the [Handmade Hero series](https:/
 The font drawing idea was taken directly from One Lone Coder's [Pixel Game Engine](https://github.com/OneLoneCoder/olcPixelGameEngine). He (javidx9) also has a [youtube channel](https://www.youtube.com/c/javidx9) covering many useful topics concerning low level graphics if you are interested.  
 The functions structure are taken from Ray's [raylib](https://github.com/raysan5/raylib) project which I use as a backend for the yet to be implemented platforms.  
 The PNG support is made possible by the [stb_image](https://github.com/nothings/stb/blob/master/stb_image.h) header.  
+Audio comes from the [miniaudio](https://github.com/mackron/miniaudio) library. 
 
