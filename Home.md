@@ -18,8 +18,8 @@ The idea behind any features is to make this a library capable of building a gam
 Also, it should only provide the minimal necessary conditions for doing so, everything else will be up to you to implement.  
 ## Inspirations
 The very start of the project was inspired by the [Handmade Hero series](https://www.youtube.com/watch?v=I5fNrmQYeuI&list=PLnuhp3Xd9PYTt6svyQPyRO_AAuMWGxPzU).  
-The font drawing idea was taken directly from One Lone Coder's [Pixel Game Engine](https://github.com/OneLoneCoder/olcPixelGameEngine). He (javidx9) also has a [YouTube channel](https://www.youtube.com/c/javidx9) covering many useful topics concerning low level graphics if you are interested.  
-The functions structure are taken from Ray's [raylib](https://github.com/raysan5/raylib) project which I use as a backend for the yet to be implemented platforms.  
+The font drawing idea was taken directly from One Lone Coder's [Pixel Game Engine](https://github.com/OneLoneCoder/olcPixelGameEngine). He (javidx9) also has a [YouTube channel](https://www.youtube.com/c/javidx9) covering many useful topics concerning low level graphics and programming in general if you are interested.  
+The functions structure are taken from Ray's [raylib](https://github.com/raysan5/raylib) project.  
 The PNG support is made possible by the [stb_image](https://github.com/nothings/stb/blob/master/stb_image.h) header.  
 Audio comes from the [miniaudio](https://github.com/mackron/miniaudio) library. 
 
